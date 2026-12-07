@@ -1,0 +1,1 @@
+@extends('layouts.app') @section('title','Contact Anchora') @section('content')<div class="card"><div class="card-body p-4 p-md-5"><h1 class="section-title">Contact Us</h1><p><b>Address</b><br>Sitio Sucoc – Brgy. Santa Maria, Agoo, La Union</p><p><b>Phone</b><br>0969-386-9802</p><p><b>Hours</b><br>6:00 AM – 10:00 PM</p></div></div>@endsection

@@ -1,0 +1,60 @@
+
+# Environment files - NEVER upload private settings
+.env
+.env.*
+!.env.example
+.env.backup
+.env.production
+
+# Laravel application keys
+/storage/*.key
+
+# SQLite databases - keep local database private
+/database/*.sqlite
+/database/*.sqlite-*
+
+# Dependencies
+/vendor
+/node_modules
+
+# Compiled frontend assets
+/public/build
+/public/hot
+/public/storage
+/public/fonts-manifest.dev.json
+
+# Laravel cache and temporary files
+/bootstrap/cache/*.php
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
+
+# Laravel testing
+/.phpunit.cache
+.phpunit.result.cache
+
+# Laravel tools
+.phpactor.json
+_ide_helper.php
+/auth.json
+
+# IDE and editor settings
+/.idea
+/.nova
+/.vscode
+/.zed
+/.cursor/
+/.codex
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Homestead.json
+Homestead.yaml
+
+# Log files
+*.log
+
+# Miscellaneous
+/.phpunit.cache

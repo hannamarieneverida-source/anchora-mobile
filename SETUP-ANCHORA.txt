@@ -1,0 +1,31 @@
+ANCHORA RESORT — MOBILE LARAVEL PROJECT
+
+1. Extract this folder to a convenient location, for example:
+   C:\Users\YOURNAME\Desktop\anchora-mobile-new
+2. Open PowerShell in that folder (the folder containing artisan).
+3. Run:
+   copy .env.example .env
+   php artisan key:generate
+   php artisan migrate
+   php artisan serve
+4. Open http://127.0.0.1:8000
+
+If vendor is missing, run: composer install
+This project uses Bootstrap from CDN and does not require npm/Vite.
+
+PWA / INSTALLATION
+- The manifest, service worker and icons are included.
+- For installation on a real phone, deploy behind HTTPS.
+- For local testing, use Chrome DevTools device toolbar (F12, Ctrl+Shift+M).
+- Admin pages are at /admin/reservations and /admin/announcements.
+
+IMPORTANT
+- This is a newly generated starter app, separate from your earlier project.
+- Admin routes are not password-protected in this starter. Add authentication before publishing it publicly.
+- Reservation and announcement tables are created by the included migrations.
+
+INSTALL BUTTON
+- The site header includes an Install App button.
+- On Android/desktop Chrome or Edge, tap it when the browser offers PWA installation.
+- On iPhone, open the site in Safari, tap Share, then Add to Home Screen.
+- Real-device installation requires HTTPS. localhost is allowed for local testing.
